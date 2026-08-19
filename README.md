@@ -6,7 +6,7 @@ A deep learning model that classifies patients as healthy or diabetic from 10 nu
 
 ---
 
-## 🩺 Overview
+##  Overview
 
 Early and accurate diagnosis of diabetes has a direct impact on treatment outcomes and quality of life. This project builds a 1D-CNN classifier — normally used for sequential/time-series data — and applies it to a fixed-length tabular feature vector, treating each sample's 10 clinical features as a short "signal" the network can learn local patterns from.
 
@@ -14,7 +14,7 @@ The pipeline covers preprocessing, model design, training, and a full evaluation
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 - **Source:** scikit-learn diabetes dataset — available via `sklearn.datasets.load_diabetes`
 - **Samples:** 442 (212 diabetic, 230 healthy - after thresholding)
@@ -25,7 +25,7 @@ The pipeline covers preprocessing, model design, training, and a full evaluation
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 A sequential 1D-CNN built with TensorFlow/Keras:
 
@@ -79,21 +79,10 @@ Out of 50 truly diabetic cases, only 6 were missed (false negatives) — an impo
 
 ---
 
-## ⚙️ Tech Stack
+ Tech Stack
 
 - **Python** · TensorFlow / Keras · Scikit-learn · NumPy · Matplotlib · Seaborn
 
 ---
 
-## 🚀 How to Run
-
-```bash
-# Clone the repository
-git clone https://github.com/sita-karimi/diabetes-diagnosis-cnn.git
-cd diabetes-diagnosis-cnn
-
-# Install dependencies
-pip install tensorflow scikit-learn matplotlib seaborn numpy
-
-# Run the model
-python diabetes.py
+This project started as a personal practice to solidify concepts I had learned in machine learning and deep learning, not to set any kind of record.
